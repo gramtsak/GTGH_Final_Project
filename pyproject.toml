@@ -1,0 +1,27 @@
+[project]
+name = "final-genai-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Panagiotis Kiousis", email = "p3210080@aueb.gr" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ddgs>=9.10.0",
+    "dotenv>=0.9.9",
+    "langchain-community>=0.4.1",
+    "langchain-openai>=1.1.10",
+    "langgraph>=1.0.9",
+    "neo4j>=6.1.0",
+    "streamlit>=1.54.0",
+    "streamlit-lottie>=0.0.5",
+    "wikipedia>=1.4.0",
+]
+
+[project.scripts]
+final-genai-project = "final_genai_project:main"
+
+[build-system]
+requires = ["uv_build>=0.9.28,<0.10.0"]
+build-backend = "uv_build"
